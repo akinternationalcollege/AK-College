@@ -1,22 +1,17 @@
-# Priority Siren Alert — APK Download Website
+# AK College — APK Download Website
 
-Static GitHub Pages website for downloading `PrioritySirenAlert.apk` on Android phones.
+Static GitHub Pages website for downloading `AK-College.apk` on Android phones.
 
-## Publish to GitHub Pages
+## Publish to GitHub Pages (`revengerspro1/AK-College`)
 
-1. Create a new repository on GitHub (for example: `priority-siren-download`).
-2. Push all files inside this `download-site` folder (`index.html`, `PrioritySirenAlert.apk`, `.nojekyll`, `README.md`) to the `main` branch:
+1. Create the repository `AK-College` under `revengerspro1`:
+   `https://github.com/new?name=AK-College&visibility=public`
+2. Push this `download-site` folder to `main`:
    ```powershell
-   git init
-   git branch -M main
-   git add .
-   git commit -m "Publish Priority Siren Alert download site"
-   git remote add origin https://github.com/<your-username>/priority-siren-download.git
+   cd "C:\Users\ansh9\.gemini\antigravity\scratch\emergency-siren-alert-system\download-site"
    git push -u origin main
    ```
-3. In the GitHub repository, open **Settings → Pages**:
-   - **Source:** `Deploy from a branch`
-   - **Branch:** `main` / `/ (root)`
-   - Click **Save**.
-4. Your live download website will open at:
-   `https://<your-username>.github.io/priority-siren-download/`
+3. Enable GitHub Pages (`main` / `/ (root)`) at:
+   `https://github.com/revengerspro1/AK-College/settings/pages`
+4. Live download website URL:
+   `https://revengerspro1.github.io/AK-College/`
