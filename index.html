@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#7f1d1d" />
+  <title>Download Priority Siren Alert — A.K. College</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #0f172a;
+      --card-2: #0b1220;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --red: #dc2626;
+      --red-dark: #991b1b;
+      --green: #10b981;
+      --green-dark: #059669;
+      --blue: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #2d090f 0%, var(--bg) 45%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #450a0a 0%, #7f1d1d 55%, #0f172a 100%);
+      border: 1px solid #991b1b;
+      border-radius: 18px;
+      padding: 24px 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    .app-badge {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 14px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #ef4444, #991b1b);
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(220, 38, 38, 0.45);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      letter-spacing: 0.3px;
+    }
+    .sub {
+      margin: 0;
+      font-size: 14px;
+      color: #fecaca;
+    }
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin: 16px 0 20px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+    }
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 390px;
+      padding: 16px 22px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--green), var(--green-dark));
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 800;
+      box-shadow: 0 10px 26px rgba(16, 185, 129, 0.35);
+      border: none;
+      cursor: pointer;
+    }
+    .btn-download:hover { filter: brightness(1.06); }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .btn-sec {
+      background: rgba(15, 23, 42, 0.85);
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-sec:hover { background: #1e293b; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 18px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 17px;
+      color: #ffffff;
+    }
+    .step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 12px;
+      border-radius: 12px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      margin-top: 10px;
+    }
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--red-dark);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .step span { font-size: 13px; color: var(--muted); }
+    .perm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    @media (max-width: 540px) {
+      .perm-grid { grid-template-columns: 1fr; }
+    }
+    .perm-item {
+      background: var(--card-2);
+      border: 1px solid #14532d;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      color: #86efac;
+      font-weight: 600;
+    }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .info-table td {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .info-table tr:last-child td { border-bottom: none; }
+    .info-table td:first-child { color: var(--muted); width: 130px; }
+    .mono {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 12px;
+      color: var(--blue);
+      word-break: break-all;
+    }
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="app-badge" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+      </div>
+      <h1>Priority Siren Alert</h1>
+      <p class="sub">A.K. College &bull; Instant Full-Screen Siren &amp; Urgent Notice App</p>
+
+      <div class="meta-pills">
+        <span class="pill">Android 8.0+</span>
+        <span class="pill">Version 1.0.0</span>
+        <span class="pill">4.77 MB APK</span>
+        <span class="pill">Works on 4G / 5G / Wi-Fi</span>
+      </div>
+
+      <a class="btn-download" href="./PrioritySirenAlert.apk" download="PrioritySirenAlert.apk">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Download PrioritySirenAlert.apk
+      </a>
+
+      <div class="btn-row">
+        <button id="shareBtn" class="btn-sec" type="button">Share Download Link</button>
+        <button id="copyUrlBtn" class="btn-sec" type="button">Copy Page Link</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How to Install on Android (4 Easy Steps)</h2>
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div>
+          <strong>Tap the green Download button above</strong>
+          <span>Chrome or your phone browser will download <code>PrioritySirenAlert.apk</code> (4.77 MB).</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div>
+          <strong>Open the APK &amp; allow Install Unknown Apps</strong>
+          <span>Tap <em>Open</em> after download finishes. If Android asks for permission to install apps from Chrome/Files, tap <strong>Settings → Allow from this source</strong>, go back, and tap <strong>Install</strong>.</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div>
+          <strong>Open the app (Connects Automatically)</strong>
+          <span>No website link or key needs to be typed — it connects automatically over Jio, Airtel, BSNL, or Wi-Fi.</span>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div>
+          <strong>Turn all 5 setup buttons Green</strong>
+          <span>Tap each button on the app's setup screen until all 5 show <em>Granted</em>, then tap <strong>Test 30s Siren Now</strong> to confirm the alarm wakes and plays loudly.</span>
+        </div>
+      </div>
+
+      <div class="perm-grid">
+        <div class="perm-item">&#10003; Notifications</div>
+        <div class="perm-item">&#10003; Display Over Other Apps</div>
+        <div class="perm-item">&#10003; Full-Screen Lock Alert</div>
+        <div class="perm-item">&#10003; Unrestricted Battery</div>
+        <div class="perm-item">&#10003; Alarms &amp; Reminders</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>APK Verification Details</h2>
+      <table class="info-table">
+        <tr>
+          <td>Package ID</td>
+          <td class="mono">com.akcollege.sirenalert</td>
+        </tr>
+        <tr>
+          <td>Version</td>
+          <td>1.0.0 (Build 1) &bull; Android 8.0+ (API 26+)</td>
+        </tr>
+        <tr>
+          <td>File Size</td>
+          <td>4.77 MB (5,003,498 bytes)</td>
+        </tr>
+        <tr>
+          <td>SHA-256</td>
+          <td>
+            <div class="mono" id="shaText">731ACB07821B2F6F367DE71756A77758442E6F01C13261AD98CD4927C3C6A2B2</div>
+            <button id="copyShaBtn" class="btn-sec" type="button" style="margin-top:8px;padding:6px 10px;font-size:11px;">Copy SHA-256</button>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      A.K. College &bull; Priority Siren Alert Distribution Page
+    </footer>
+  </div>
+
+  <script>
+    const copyShaBtn = document.getElementById("copyShaBtn");
+    const copyUrlBtn = document.getElementById("copyUrlBtn");
+    const shareBtn = document.getElementById("shareBtn");
+
+    copyShaBtn.addEventListener("click", async () => {
+      const text = document.getElementById("shaText").textContent.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        copyShaBtn.textContent = "Copied SHA-256!";
+        setTimeout(() => (copyShaBtn.textContent = "Copy SHA-256"), 2000);
+      } catch {
+        prompt("APK SHA-256:", text);
+      }
+    });
+
+    copyUrlBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(location.href);
+        copyUrlBtn.textContent = "Link Copied!";
+        setTimeout(() => (copyUrlBtn.textContent = "Copy Page Link"), 2000);
+      } catch {
+        prompt("Copy download page link:", location.href);
+      }
+    });
+
+    shareBtn.addEventListener("click", async () => {
+      const shareData = {
+        title: "Priority Siren Alert APK",
+        text: "Install A.K. College Priority Siren Alert on Android:",
+        url: location.href
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch {}
+      }
+      copyUrlBtn.click();
+    });
+  </script>
+</body>
+</html>
