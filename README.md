@@ -1,17 +1,13 @@
-# AK College — APK Download Website
+# AK College — APK Download & Auto-Update Website
 
-Static GitHub Pages website for downloading `AK-College.apk` on Android phones.
+Static GitHub Pages website for downloading `AK-College.apk` and serving `version.json` for automatic in-app updates.
 
-## Publish to GitHub Pages (`revengerspro1/AK-College`)
+## Publishing New App Updates
 
-1. Create the repository `AK-College` under `revengerspro1`:
-   `https://github.com/new?name=AK-College&visibility=public`
-2. Push this `download-site` folder to `main`:
-   ```powershell
-   cd "C:\Users\ansh9\.gemini\antigravity\scratch\emergency-siren-alert-system\download-site"
-   git push -u origin main
-   ```
-3. Enable GitHub Pages (`main` / `/ (root)`) at:
-   `https://github.com/revengerspro1/AK-College/settings/pages`
-4. Live download website URL:
-   `https://revengerspro1.github.io/AK-College/`
+Whenever a new `AK-College.apk` is built with a higher `versionCode`:
+1. Update `AK-College.apk` in this repository.
+2. Update `version.json` (`versionCode`, `versionName`, `sha256`, `sizeBytes`, `releaseNotes`).
+3. Update `index.html` with the matching version and SHA-256.
+4. Commit/push to `main` on `https://github.com/revengerspro1/AK-College`.
+
+Every installed phone running **AK College v1.1.0+** checks `https://revengerspro1.github.io/AK-College/version.json` first thing on startup (and every 4 hours in the background) and pulls the verified update automatically.
