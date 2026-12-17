@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "2.0.0",
   "apkUrl": "https://revengerspro1.github.io/AK-College/AK-College.apk",
-  "sha256": "F0E74CA13BA2FECABC3D06A949494C93EA977BD353707B105434C620F4C98021",
-  "sizeBytes": 5017946,
-  "releaseNotes": "Added startup update-first auto-updater with SHA-256 verification and background update alerts."
+  "sha256": "553187F3E7B12DAA96FD9FEFD38D62A477BC21ECFFBFB51145F008EA8BFFD2B7",
+  "sizeBytes": 5040746,
+  "releaseNotes": "Merged Student Scholarship Portal (private sign-in with Mobile Number + Date of Birth) with 24/7 Priority Alert Siren and startup auto-updater."
 }
