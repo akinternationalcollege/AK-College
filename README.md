@@ -1,6 +1,6 @@
 # AK College — Student Scholarship Portal & Priority Alert APK
 
-Static GitHub Pages website for downloading `AK-College.apk` (currently **v2.0.0 / Build 3**, SHA-256 `55E5F51E9BC1E39383580CBB994E59C08F88DFD87ADCD88CAA8AB8BEA6D8B9C1`) and serving `version.json` for automatic in-app updates.
+Static GitHub Pages website for downloading `AK-College.apk` (currently **v2.1.0 / Build 4**, SHA-256 `97497051DA771D27719F24CB0B148B3ED5391DE16F9A8C3A85725754859C1C1F`) and serving `version.json` for automatic in-app updates.
 
 Students sign in using their registered **Mobile Number + Date of Birth** to view **only their own** Samaj Kalyan scholarship applications, objection details, fix steps, bank verification status, and audit trail, while keeping the 24/7 Priority Alert Siren and startup auto-updater active.
 

@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.0",
+  "versionCode": 4,
+  "versionName": "2.1.0",
   "apkUrl": "https://revengerspro1.github.io/AK-College/AK-College.apk",
-  "sha256": "55E5F51E9BC1E39383580CBB994E59C08F88DFD87ADCD88CAA8AB8BEA6D8B9C1",
-  "sizeBytes": 5040850,
-  "releaseNotes": "Merged Student Scholarship Portal (private sign-in with Mobile Number + Date of Birth) with 24/7 Priority Alert Siren and startup auto-updater."
+  "sha256": "97497051DA771D27719F24CB0B148B3ED5391DE16F9A8C3A85725754859C1C1F",
+  "sizeBytes": 5042578,
+  "releaseNotes": "Added NPCI DBT Bank Seeding Check button with step-by-step BASE instructions, plus Student Scholarship Portal and 24/7 Priority Siren fixes."
 }
