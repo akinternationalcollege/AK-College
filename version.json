@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2.0",
-  "apkUrl": "https://revengerspro1.github.io/AK-College/AK-College.apk",
-  "sha256": "237C6BE9E56150D0DFB545783117936E03467AB4C6A8567B7BF40A1D87B4AFAB",
-  "sizeBytes": 5051226,
-  "releaseNotes": "Friendly royal-blue & emerald campus design (new Graduation Cap icon & rounded UI inside/outside), NPCI DBT check guide, and intact 24/7 Priority Alert siren."
+  "versionCode": 6,
+  "versionName": "2.2.1",
+  "apkUrl": "https://akinternationalcollege.github.io/AK-College/AK-College.apk",
+  "sha256": "8A8B7AA3C936AB09F4D25D3DF6CDCBF4881F5FE77E329D6B3042E235CD9136FB",
+  "sizeBytes": 5051198,
+  "releaseNotes": "Migrated AK College repository & auto-updater to akinternationalcollege.github.io/AK-College, with friendly royal-blue/emerald Graduation Cap icon, NPCI DBT check guide, and intact 24/7 Priority Alert siren."
 }
