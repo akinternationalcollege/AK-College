@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.2.1",
+  "versionCode": 7,
+  "versionName": "2.2.2",
   "apkUrl": "https://akinternationalcollege.github.io/AK-College/AK-College.apk",
-  "sha256": "8A8B7AA3C936AB09F4D25D3DF6CDCBF4881F5FE77E329D6B3042E235CD9136FB",
-  "sizeBytes": 5051198,
-  "releaseNotes": "Migrated AK College repository & auto-updater to akinternationalcollege.github.io/AK-College, with friendly royal-blue/emerald Graduation Cap icon, NPCI DBT check guide, and intact 24/7 Priority Alert siren."
+  "sha256": "A5A6C654F5320AAB573832B3435940E13889DA8F15EDB9BEF8DE9AB30E4EA588",
+  "sizeBytes": 5056038,
+  "releaseNotes": "Stronger 24/7 background survival (Android 15 specialUse service, task-swipe auto-restart watchdog, MY_PACKAGE_REPLACED auto-resume, and Step 7 Phone Autostart setup guide)."
 }
